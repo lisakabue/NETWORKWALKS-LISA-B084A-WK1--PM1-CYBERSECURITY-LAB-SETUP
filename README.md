@@ -88,3 +88,12 @@ The expected IPv4 address is:
 ## 5. Conclusion
 
 This practical provided hands-on experience with static IP configuration, NetworkManager, and virtual networking in Kali Linux using Oracle VirtualBox.
+
+## 6. Skills Demonstrated
+
+- Configuring static IPv4 addresses in Kali Linux.
+- Using NetworkManager (`nmcli`) to manage network connections.
+- Identifying network interfaces and connection profiles.
+- Understanding IPv4 addressing and subnet prefixes.
+- Configuring NAT Network adapters in VirtualBox.
+- Troubleshooting virtual network connectivity.
